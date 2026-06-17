@@ -1,0 +1,96 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Administrador",
+      "email": "admin@bet.com",
+      "senha": "123",
+      "perfil": "admin",
+      "saldo": 0,
+      "bonus": 0
+    },
+    {
+      "id": 2,
+      "nome": "João Jogador",
+      "email": "joao@bet.com",
+      "senha": "123",
+      "perfil": "usuario",
+      "saldo": 1000,
+      "bonus": 50
+    },
+    {
+      "id": 3,
+      "nome": "Maria Jogadora",
+      "email": "maria@bet.com",
+      "senha": "123",
+      "perfil": "usuario",
+      "saldo": 1200,
+      "bonus": 30
+    }
+  ],
+  "eventos": [
+    {
+      "id": 1,
+      "timeA": "Brasil",
+      "timeB": "Argentina",
+      "esporte": "Futebol",
+      "data": "2026-06-20",
+      "status": "aberto",
+      "resultado": "",
+      "oddA": 2.0,
+      "oddB": 2.5
+    },
+    {
+      "id": 2,
+      "timeA": "Lakers",
+      "timeB": "Celtics",
+      "esporte": "Basquete",
+      "data": "2026-06-25",
+      "status": "aberto",
+      "resultado": "",
+      "oddA": 1.8,
+      "oddB": 2.2
+    },
+    {
+      "id": 3,
+      "timeA": "Cruzeiro",
+      "timeB": "Atlético",
+      "esporte": "Futebol",
+      "data": "2026-07-02",
+      "status": "encerrado",
+      "resultado": "Cruzeiro",
+      "oddA": 2.3,
+      "oddB": 2.1
+    }
+  ],
+  "apostas": [
+    {
+      "id": 1,
+      "usuarioId": 2,
+      "eventoId": 3,
+      "palpite": "Cruzeiro",
+      "valor": 100,
+      "status": "ganhou",
+      "retorno": 230,
+      "data": "2026-06-10"
+    }
+  ],
+  "movimentacoes": [
+    {
+      "id": 1,
+      "usuarioId": 2,
+      "tipo": "bonus",
+      "descricao": "Bônus inicial fictício",
+      "valor": 50,
+      "data": "2026-06-01"
+    },
+    {
+      "id": 2,
+      "usuarioId": 2,
+      "tipo": "premio",
+      "descricao": "Prêmio fictício por aposta vencedora",
+      "valor": 230,
+      "data": "2026-06-10"
+    }
+  ]
+}
